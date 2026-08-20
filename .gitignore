@@ -1,0 +1,16 @@
+# Dependency directories
+node_modules/
+
+# Env/Secrets
+.env
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+*.pem
+
+# Editor/OS files
+.vscode/
+.idea/
+Thumbs.db
+.DS_Store

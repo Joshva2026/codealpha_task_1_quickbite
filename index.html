@@ -1,0 +1,1694 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>QuickBite — Food Delivery Mobile App Wireframes & UX Dashboard</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap"
+    rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+  <div class="dashboard-container">
+    <!-- Sidebar: Dashboard navigation and controls -->
+    <aside class="sidebar">
+      <div class="sidebar-header">
+        <h1>QuickBite</h1>
+        <span class="badge">UX WIREFRAMES</span>
+        <p style="font-size: 12px; margin-top: 8px; color: var(--dash-text-secondary);">
+          CodeAlpha UI/UX Internship<br>Task 1 Submission
+        </p>
+      </div>
+
+      <nav class="sidebar-nav">
+        <div class="sidebar-nav-title">Presentation Views</div>
+        <button class="tab-btn active" data-tab="grid-view">
+          <span class="icon">📱</span> Grid View (All Screens)
+        </button>
+        <button class="tab-btn" data-tab="interactive-view">
+          <span class="icon">✨</span> Interactive Prototype
+        </button>
+        <button class="tab-btn" data-tab="flow-view">
+          <span class="icon">➔</span> User Navigation Flow
+        </button>
+        <button class="tab-btn" data-tab="annotations-view">
+          <span class="icon">📝</span> UX Annotations
+        </button>
+        <button class="tab-btn" data-tab="presentation-view">
+          <span class="icon">📋</span> Wireframe Presentation
+        </button>
+        <button class="tab-btn" data-tab="design-system-view">
+          <span class="icon">🎨</span> Design System & Specs
+        </button>
+      </nav>
+
+      <!-- Visual Fidelity Selector -->
+      <div class="fidelity-selector-container">
+        <div class="fidelity-selector-title">Visual Fidelity</div>
+        <div class="fidelity-btn-group">
+          <button class="fidelity-btn active" id="btn-lowfi-mode">Low-Fi</button>
+          <button class="fidelity-btn" id="btn-hifi-mode">Hi-Fi</button>
+        </div>
+      </div>
+
+      <!-- Quick Jump Control (Only visible when interactive prototype is active) -->
+      <div class="quick-selector-container" id="quick-selector-div" style="display: none;">
+        <div class="quick-selector-title">Quick Screen Jump</div>
+        <select class="quick-select" id="screen-jump-dropdown">
+          <option value="welcome">1. Welcome Screen</option>
+          <option value="location">2. Location Screen</option>
+          <option value="home">3. Home Screen</option>
+          <option value="search">4. Search Screen</option>
+          <option value="restaurant">5. Restaurant Details</option>
+          <option value="cart">6. Cart Screen</option>
+          <option value="checkout">7. Checkout Screen</option>
+          <option value="confirmation">8. Order Confirmation</option>
+          <option value="tracking">9. Order Tracking</option>
+          <option value="profile">10. User Profile</option>
+        </select>
+      </div>
+    </aside>
+
+    <!-- Main Content Area -->
+    <main class="main-content">
+
+      <!-- ========================================================
+           VIEW PANEL 1: GRID VIEW (All 10 screens rendered together)
+           ======================================================== -->
+      <div class="view-panel active" id="grid-view">
+        <div class="grid-layout">
+
+          <!-- Screen 1: Welcome -->
+          <div class="grid-item">
+            <div class="grid-item-header">1. WELCOME SCREEN</div>
+            <div class="wireframe-screen" id="grid-screen-welcome" data-screen-id="welcome">
+              <div class="wf-status-bar">
+                <span class="status-time">09:41</span>
+                <div class="status-right">
+                  <span>📶</span><span>🔋</span>
+                </div>
+              </div>
+              <div class="wf-body"
+                style="justify-content: space-between; align-items: center; text-align: center; padding: 40px 24px;">
+                <div style="margin-top: 40px;">
+                  <div class="avatar-placeholder"
+                    style="margin-bottom: 12px; border-radius: 8px; width: 60px; height: 60px;">QB</div>
+                  <h2 style="font-size: 28px; font-weight: 800; text-transform: uppercase; letter-spacing: 1px;">
+                    QuickBite</h2>
+                  <div class="bar-placeholder half" style="margin: 8px auto 0 auto;"></div>
+                </div>
+
+                <div class="img-placeholder"
+                  style="height: 240px; margin: 20px 0; border: 2px dashed var(--wf-border-dashed);">
+                  <svg viewBox="0 0 100 100" preserveAspectRatio="none">
+                    <line x1="0" y1="0" x2="100" y2="100" stroke="#cccccc" stroke-width="1"></line>
+                    <line x1="100" y1="0" x2="0" y2="100" stroke="#cccccc" stroke-width="1"></line>
+                  </svg>
+                  <span>App Splash Graphic Placeholder</span>
+                </div>
+
+                <div style="width: 100%; margin-bottom: 20px;">
+                  <p style="font-size: 16px; font-weight: bold; margin-bottom: 24px; color: var(--wf-text-secondary);">
+                    Delicious food delivered to you
+                  </p>
+                  <button class="btn-lowfi btn-start-flow" style="margin-bottom: 16px;">Get Started</button>
+                  <a href="#" class="btn-go-profile"
+                    style="color: var(--wf-text-primary); font-size: 13px; font-weight: bold; text-decoration: underline;">
+                    Login / Sign In
+                  </a>
+                </div>
+              </div>
+              <div class="wf-home-indicator">
+                <div class="home-bar-mock"></div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Screen 2: Location -->
+          <div class="grid-item">
+            <div class="grid-item-header">2. LOCATION SCREEN</div>
+            <div class="wireframe-screen" id="grid-screen-location" data-screen-id="location">
+              <div class="wf-status-bar">
+                <span class="status-time">09:41</span>
+                <div class="status-right">
+                  <span>📶</span><span>🔋</span>
+                </div>
+              </div>
+              <div class="wf-header-bar">
+                <div class="header-left">
+                  <a href="#" class="btn-icon-placeholder btn-back-welcome">◀</a>
+                </div>
+                <div class="header-center">
+                  <span class="header-title">Location Setup</span>
+                </div>
+                <div class="header-right"></div>
+              </div>
+              <div class="wf-body" style="justify-content: space-between; padding: 24px 16px;">
+                <div>
+                  <h2 style="font-size: 20px; font-weight: 800; margin-bottom: 8px;">Where are you?</h2>
+                  <p style="font-size: 13px; color: var(--wf-text-secondary); margin-bottom: 30px;">
+                    We need your location to show available kitchens and delivery times near you.
+                  </p>
+
+                  <div style="display: flex; justify-content: center; margin-bottom: 30px;">
+                    <div class="avatar-placeholder" style="width: 100px; height: 100px; margin: 0;">📍</div>
+                  </div>
+
+                  <div class="input-lowfi-container">
+                    <span class="input-lowfi-icon">🔍</span>
+                    <input type="text" class="input-lowfi" placeholder="Enter delivery address..."
+                      value="123, Low-Fi Lane, Wireframe City">
+                  </div>
+
+                  <button class="btn-lowfi-outline btn-current-location"
+                    style="margin-bottom: 12px; font-size: 12px; display: flex; align-items: center; justify-content: center; gap: 8px;">
+                    🎯 Use Current Location
+                  </button>
+                </div>
+
+                <div>
+                  <button class="btn-lowfi btn-location-continue">Continue to Home</button>
+                </div>
+              </div>
+              <div class="wf-home-indicator">
+                <div class="home-bar-mock"></div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Screen 3: Home -->
+          <div class="grid-item">
+            <div class="grid-item-header">3. HOME SCREEN</div>
+            <div class="wireframe-screen" id="grid-screen-home" data-screen-id="home">
+              <div class="wf-status-bar">
+                <span class="status-time">09:41</span>
+                <div class="status-right">
+                  <span>📶</span><span>🔋</span>
+                </div>
+              </div>
+              <div class="wf-header-bar">
+                <div class="header-left">
+                  <a href="#" class="btn-icon-placeholder">☰</a>
+                </div>
+                <div class="header-center">
+                  <span class="header-title" style="font-weight: 800;">QuickBite</span>
+                </div>
+                <div class="header-right">
+                  <a href="#" class="btn-icon-placeholder circle">🔔</a>
+                </div>
+              </div>
+              <div class="wf-body" style="padding: 16px 12px;">
+
+                <!-- Active Location Bar -->
+                <div
+                  style="display: flex; align-items: center; justify-content: space-between; margin-bottom: 12px; background: var(--wf-surface); padding: 8px; border-radius: 4px; border: 1px solid var(--wf-border-light); cursor: pointer;"
+                  class="btn-go-location">
+                  <span
+                    style="font-size: 11px; font-weight: bold; overflow: hidden; text-overflow: ellipsis; white-space: nowrap;">
+                    📍 Delivering to: 123, Low-Fi Lane
+                  </span>
+                  <span style="font-size: 10px;">▼</span>
+                </div>
+
+                <!-- Mock Search Bar (Triggers Search Screen) -->
+                <div class="input-lowfi-container btn-go-search" style="margin-bottom: 16px; cursor: pointer;">
+                  <span class="input-lowfi-icon">🔍</span>
+                  <div class="input-lowfi"
+                    style="color: var(--wf-text-secondary); background: #fff; height: 42px; display: flex; align-items: center;">
+                    Search for food or restaurants...
+                  </div>
+                </div>
+
+                <!-- Categories -->
+                <div class="wf-section-title">
+                  <span>Food Categories</span>
+                </div>
+                <div class="categories-scroll">
+                  <div class="category-item btn-go-restaurant">
+                    <div class="category-circle-placeholder">🍕</div>
+                    <span class="category-label">Pizza</span>
+                  </div>
+                  <div class="category-item btn-go-restaurant">
+                    <div class="category-circle-placeholder">🍔</div>
+                    <span class="category-label">Burger</span>
+                  </div>
+                  <div class="category-item btn-go-restaurant">
+                    <div class="category-circle-placeholder">🍛</div>
+                    <span class="category-label">South Indian</span>
+                  </div>
+                  <div class="category-item btn-go-restaurant">
+                    <div class="category-circle-placeholder">🥢</div>
+                    <span class="category-label">Chinese</span>
+                  </div>
+                  <div class="category-item btn-go-restaurant">
+                    <div class="category-circle-placeholder">🍰</div>
+                    <span class="category-label">Dessert</span>
+                  </div>
+                </div>
+
+                <!-- Popular Restaurants -->
+                <div class="wf-section-title">
+                  <span>Popular Restaurants</span>
+                </div>
+                <div class="restaurant-list">
+
+                  <div class="restaurant-card btn-go-restaurant">
+                    <div class="img-placeholder" style="height: 110px;">
+                      <svg viewBox="0 0 100 100" preserveAspectRatio="none">
+                        <line x1="0" y1="0" x2="100" y2="100" stroke="#cccccc" stroke-width="1"></line>
+                        <line x1="100" y1="0" x2="0" y2="100" stroke="#cccccc" stroke-width="1"></line>
+                      </svg>
+                      <span>Restaurant Banner [1]</span>
+                    </div>
+                    <div class="restaurant-card-info">
+                      <div class="restaurant-name">Pizza Palace</div>
+                      <div class="restaurant-meta">
+                        <span>★ 4.5 • Cuisines: Italian</span>
+                        <span style="font-family: var(--wf-font-mono);">25-30 mins</span>
+                      </div>
+                    </div>
+                  </div>
+
+                  <div class="restaurant-card btn-go-restaurant">
+                    <div class="img-placeholder" style="height: 110px;">
+                      <svg viewBox="0 0 100 100" preserveAspectRatio="none">
+                        <line x1="0" y1="0" x2="100" y2="100" stroke="#cccccc" stroke-width="1"></line>
+                        <line x1="100" y1="0" x2="0" y2="100" stroke="#cccccc" stroke-width="1"></line>
+                      </svg>
+                      <span>Restaurant Banner [2]</span>
+                    </div>
+                    <div class="restaurant-card-info">
+                      <div class="restaurant-name">Burger Hub</div>
+                      <div class="restaurant-meta">
+                        <span>★ 4.2 • Cuisines: Fast Food</span>
+                        <span style="font-family: var(--wf-font-mono);">15-20 mins</span>
+                      </div>
+                    </div>
+                  </div>
+
+                </div>
+
+              </div>
+
+              <!-- Bottom Nav Bar -->
+              <div class="wf-bottom-nav">
+                <a class="nav-tab active btn-go-home">
+                  <div class="nav-icon-placeholder">🏠</div>
+                  <span>Home</span>
+                </a>
+                <a class="nav-tab btn-go-search">
+                  <div class="nav-icon-placeholder">🔍</div>
+                  <span>Search</span>
+                </a>
+                <a class="nav-tab btn-go-cart">
+                  <div class="nav-icon-placeholder">🛒</div>
+                  <span>Cart</span>
+                </a>
+                <a class="nav-tab btn-go-profile">
+                  <div class="nav-icon-placeholder">👤</div>
+                  <span>Profile</span>
+                </a>
+              </div>
+              <div class="wf-home-indicator">
+                <div class="home-bar-mock"></div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Screen 4: Search -->
+          <div class="grid-item">
+            <div class="grid-item-header">4. SEARCH SCREEN</div>
+            <div class="wireframe-screen" id="grid-screen-search" data-screen-id="search">
+              <div class="wf-status-bar">
+                <span class="status-time">09:41</span>
+                <div class="status-right">
+                  <span>📶</span><span>🔋</span>
+                </div>
+              </div>
+              <div class="wf-header-bar">
+                <div class="header-left">
+                  <a href="#" class="btn-icon-placeholder btn-go-home">◀</a>
+                </div>
+                <div class="header-center">
+                  <span class="header-title">Search Directory</span>
+                </div>
+                <div class="header-right"></div>
+              </div>
+              <div class="wf-body" style="padding: 16px 12px;">
+
+                <div class="input-lowfi-container">
+                  <span class="input-lowfi-icon">🔍</span>
+                  <input type="text" class="input-lowfi" placeholder="Search for food or restaurants..." value="Pizza">
+                </div>
+
+                <div class="search-suggest-box">
+                  <div class="wf-section-title">
+                    <span>Recent Searches</span>
+                  </div>
+                  <div class="suggest-list">
+                    <div class="suggest-item btn-go-restaurant">🍕 Pizza</div>
+                    <div class="suggest-item btn-go-restaurant">🍔 Burger</div>
+                  </div>
+                </div>
+
+                <div class="search-suggest-box" style="margin-top: 10px;">
+                  <div class="wf-section-title">
+                    <span>Popular Searches</span>
+                  </div>
+                  <div class="tags-container">
+                    <span class="search-tag btn-go-restaurant">Chicken Biryani</span>
+                    <span class="search-tag btn-go-restaurant">Biryani</span>
+                    <span class="search-tag btn-go-restaurant">Chinese Noodles</span>
+                    <span class="search-tag btn-go-restaurant">Desserts</span>
+                  </div>
+                </div>
+
+              </div>
+
+              <!-- Bottom Nav Bar -->
+              <div class="wf-bottom-nav">
+                <a class="nav-tab btn-go-home">
+                  <div class="nav-icon-placeholder">🏠</div>
+                  <span>Home</span>
+                </a>
+                <a class="nav-tab active btn-go-search">
+                  <div class="nav-icon-placeholder">🔍</div>
+                  <span>Search</span>
+                </a>
+                <a class="nav-tab btn-go-cart">
+                  <div class="nav-icon-placeholder">🛒</div>
+                  <span>Cart</span>
+                </a>
+                <a class="nav-tab btn-go-profile">
+                  <div class="nav-icon-placeholder">👤</div>
+                  <span>Profile</span>
+                </a>
+              </div>
+              <div class="wf-home-indicator">
+                <div class="home-bar-mock"></div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Screen 5: Restaurant Details -->
+          <div class="grid-item">
+            <div class="grid-item-header">5. RESTAURANT DETAILS</div>
+            <div class="wireframe-screen" id="grid-screen-restaurant" data-screen-id="restaurant">
+              <div class="wf-status-bar">
+                <span class="status-time">09:41</span>
+                <div class="status-right">
+                  <span>📶</span><span>🔋</span>
+                </div>
+              </div>
+              <div class="wf-header-bar">
+                <div class="header-left">
+                  <a href="#" class="btn-icon-placeholder btn-go-home">◀</a>
+                </div>
+                <div class="header-center">
+                  <span class="header-title">Pizza Palace</span>
+                </div>
+                <div class="header-right">
+                  <a href="#" class="btn-icon-placeholder circle">♡</a>
+                </div>
+              </div>
+              <div class="wf-body" style="padding: 0 12px 12px 12px;">
+
+                <div class="img-placeholder"
+                  style="height: 150px; margin: 0 -12px 16px -12px; border-bottom: 1px solid var(--wf-border-dark);">
+                  <svg viewBox="0 0 100 100" preserveAspectRatio="none">
+                    <line x1="0" y1="0" x2="100" y2="100" stroke="#cccccc" stroke-width="1"></line>
+                    <line x1="100" y1="0" x2="0" y2="100" stroke="#cccccc" stroke-width="1"></line>
+                  </svg>
+                  <span>Restaurant Hero Banner</span>
+                </div>
+
+                <div style="margin-bottom: 20px;">
+                  <h2 style="font-size: 20px; font-weight: 800;">Pizza Palace</h2>
+                  <p style="font-size: 12px; color: var(--wf-text-secondary); margin-top: 4px;">
+                    ★ 4.5 (100+ ratings) • 25 mins • Italian, Fast Food • ₹₹
+                  </p>
+                </div>
+
+                <div class="wf-section-title">
+                  <span>Popular Items</span>
+                </div>
+
+                <div class="food-card-list">
+
+                  <div class="food-card">
+                    <div class="food-card-details">
+                      <div class="food-title">Pizza Margherita</div>
+                      <div class="food-price">₹249</div>
+                      <div class="bar-placeholder two-thirds" style="margin-top: 6px; margin-bottom: 0;"></div>
+                    </div>
+                    <div class="food-card-img-placeholder img-placeholder">
+                      <svg viewBox="0 0 100 100" preserveAspectRatio="none">
+                        <line x1="0" y1="0" x2="100" y2="100" stroke="#dddddd" stroke-width="1"></line>
+                        <line x1="100" y1="0" x2="0" y2="100" stroke="#dddddd" stroke-width="1"></line>
+                      </svg>
+                      <span style="font-size: 8px; padding: 1px 3px;">Food</span>
+                    </div>
+                    <div class="food-action">
+                      <button class="btn-lowfi-inline btn-add-item" data-item-name="Pizza Margherita"
+                        data-item-price="249">Add +</button>
+                    </div>
+                  </div>
+
+                  <div class="food-card">
+                    <div class="food-card-details">
+                      <div class="food-title">Chicken Pizza</div>
+                      <div class="food-price">₹299</div>
+                      <div class="bar-placeholder two-thirds" style="margin-top: 6px; margin-bottom: 0;"></div>
+                    </div>
+                    <div class="food-card-img-placeholder img-placeholder">
+                      <svg viewBox="0 0 100 100" preserveAspectRatio="none">
+                        <line x1="0" y1="0" x2="100" y2="100" stroke="#dddddd" stroke-width="1"></line>
+                        <line x1="100" y1="0" x2="0" y2="100" stroke="#dddddd" stroke-width="1"></line>
+                      </svg>
+                      <span style="font-size: 8px; padding: 1px 3px;">Food</span>
+                    </div>
+                    <div class="food-action">
+                      <button class="btn-lowfi-inline btn-add-item" data-item-name="Chicken Pizza"
+                        data-item-price="299">Add +</button>
+                    </div>
+                  </div>
+
+                </div>
+
+                <!-- Floating Cart Bar (Will be shown dynamically or as standard static reference on wireframe) -->
+                <div class="wf-view-cart-bar btn-go-cart" id="floating-cart-bar" style="margin-top: 20px;">
+                  <div class="view-cart-left">
+                    <span class="cart-badge" id="cart-badge-count">2</span>
+                    <span class="view-cart-title">View Cart</span>
+                  </div>
+                  <div class="view-cart-right">
+                    <span id="cart-total-value">₹548</span>
+                    <span>➔</span>
+                  </div>
+                </div>
+
+              </div>
+
+              <!-- Bottom Nav Bar -->
+              <div class="wf-bottom-nav">
+                <a class="nav-tab active btn-go-home">
+                  <div class="nav-icon-placeholder">🏠</div>
+                  <span>Home</span>
+                </a>
+                <a class="nav-tab btn-go-search">
+                  <div class="nav-icon-placeholder">🔍</div>
+                  <span>Search</span>
+                </a>
+                <a class="nav-tab btn-go-cart">
+                  <div class="nav-icon-placeholder">🛒</div>
+                  <span>Cart</span>
+                </a>
+                <a class="nav-tab btn-go-profile">
+                  <div class="nav-icon-placeholder">👤</div>
+                  <span>Profile</span>
+                </a>
+              </div>
+              <div class="wf-home-indicator">
+                <div class="home-bar-mock"></div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Screen 6: Cart -->
+          <div class="grid-item">
+            <div class="grid-item-header">6. CART SCREEN</div>
+            <div class="wireframe-screen" id="grid-screen-cart" data-screen-id="cart">
+              <div class="wf-status-bar">
+                <span class="status-time">09:41</span>
+                <div class="status-right">
+                  <span>📶</span><span>🔋</span>
+                </div>
+              </div>
+              <div class="wf-header-bar">
+                <div class="header-left">
+                  <a href="#" class="btn-icon-placeholder btn-go-restaurant">◀</a>
+                </div>
+                <div class="header-center">
+                  <span class="header-title">My Cart</span>
+                </div>
+                <div class="header-right"></div>
+              </div>
+              <div class="wf-body" style="padding: 16px 12px;">
+
+                <h3
+                  style="font-size: 15px; font-weight: 800; margin-bottom: 16px; border-bottom: 1px solid var(--wf-border-dark); padding-bottom: 6px;">
+                  Order from: Pizza Palace
+                </h3>
+
+                <!-- Cart Items -->
+                <div class="cart-items-container" id="cart-items-list">
+
+                  <div class="cart-item" data-item-name="Pizza Margherita">
+                    <div class="cart-item-info">
+                      <div class="cart-item-title">Pizza Margherita</div>
+                      <div class="cart-item-price">₹249</div>
+                    </div>
+                    <div class="cart-item-controls">
+                      <button class="btn-qty btn-minus" data-name="Pizza Margherita">-</button>
+                      <span class="qty-val" data-name="Pizza Margherita">1</span>
+                      <button class="btn-qty btn-plus" data-name="Pizza Margherita">+</button>
+                    </div>
+                  </div>
+
+                  <div class="cart-item" data-item-name="Chicken Pizza">
+                    <div class="cart-item-info">
+                      <div class="cart-item-title">Chicken Pizza</div>
+                      <div class="cart-item-price">₹299</div>
+                    </div>
+                    <div class="cart-item-controls">
+                      <button class="btn-qty btn-minus" data-name="Chicken Pizza">-</button>
+                      <span class="qty-val" data-name="Chicken Pizza">1</span>
+                      <button class="btn-qty btn-plus" data-name="Chicken Pizza">+</button>
+                    </div>
+                  </div>
+
+                </div>
+
+                <!-- Price summary calculation -->
+                <div class="cart-summary">
+                  <div class="summary-row">
+                    <span>Subtotal</span>
+                    <span class="val" id="summary-subtotal">₹548</span>
+                  </div>
+                  <div class="summary-row">
+                    <span>Delivery Fee</span>
+                    <span class="val">₹40</span>
+                  </div>
+                  <div class="summary-row total">
+                    <span>Total Amount</span>
+                    <span class="val" id="summary-total">₹588</span>
+                  </div>
+                </div>
+
+                <div style="margin-top: auto;">
+                  <button class="btn-lowfi btn-proceed-checkout">Proceed to Checkout</button>
+                </div>
+
+              </div>
+
+              <!-- Bottom Nav Bar -->
+              <div class="wf-bottom-nav">
+                <a class="nav-tab btn-go-home">
+                  <div class="nav-icon-placeholder">🏠</div>
+                  <span>Home</span>
+                </a>
+                <a class="nav-tab btn-go-search">
+                  <div class="nav-icon-placeholder">🔍</div>
+                  <span>Search</span>
+                </a>
+                <a class="nav-tab active btn-go-cart">
+                  <div class="nav-icon-placeholder">🛒</div>
+                  <span>Cart</span>
+                </a>
+                <a class="nav-tab btn-go-profile">
+                  <div class="nav-icon-placeholder">👤</div>
+                  <span>Profile</span>
+                </a>
+              </div>
+              <div class="wf-home-indicator">
+                <div class="home-bar-mock"></div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Screen 7: Checkout -->
+          <div class="grid-item">
+            <div class="grid-item-header">7. CHECKOUT SCREEN</div>
+            <div class="wireframe-screen" id="grid-screen-checkout" data-screen-id="checkout">
+              <div class="wf-status-bar">
+                <span class="status-time">09:41</span>
+                <div class="status-right">
+                  <span>📶</span><span>🔋</span>
+                </div>
+              </div>
+              <div class="wf-header-bar">
+                <div class="header-left">
+                  <a href="#" class="btn-icon-placeholder btn-go-cart">◀</a>
+                </div>
+                <div class="header-center">
+                  <span class="header-title">Checkout Details</span>
+                </div>
+                <div class="header-right"></div>
+              </div>
+              <div class="wf-body" style="padding: 16px 12px;">
+
+                <!-- Address block -->
+                <div class="checkout-section">
+                  <div class="checkout-section-header">
+                    <span>Delivery Address</span>
+                    <span class="checkout-edit-btn btn-go-location">Edit</span>
+                  </div>
+                  <div class="checkout-section-body">
+                    <p style="font-weight: bold; margin-bottom: 2px;">John Doe</p>
+                    <p style="color: var(--wf-text-secondary); font-size: 12px; line-height: 1.4;">
+                      123, Low-Fi Lane, Wireframe City - 560001
+                    </p>
+                  </div>
+                </div>
+
+                <!-- Payment Method options -->
+                <div class="checkout-section">
+                  <div class="checkout-section-header">
+                    <span>Payment Method</span>
+                  </div>
+                  <div class="checkout-section-body payment-options">
+                    <label class="payment-option">
+                      <input type="radio" name="payment-method-grid" value="upi" checked>
+                      <span>UPI (GPay / PhonePe)</span>
+                    </label>
+                    <label class="payment-option">
+                      <input type="radio" name="payment-method-grid" value="card">
+                      <span>Credit / Debit Card</span>
+                    </label>
+                    <label class="payment-option">
+                      <input type="radio" name="payment-method-grid" value="cod">
+                      <span>Cash on Delivery</span>
+                    </label>
+                  </div>
+                </div>
+
+                <!-- Subtotals -->
+                <div class="cart-summary" style="border-top: 1px solid var(--wf-border-light); margin-bottom: 20px;">
+                  <div class="summary-row">
+                    <span>Order Subtotal</span>
+                    <span class="val" id="checkout-subtotal">₹548</span>
+                  </div>
+                  <div class="summary-row">
+                    <span>Delivery Charges</span>
+                    <span class="val">₹40</span>
+                  </div>
+                  <div class="summary-row total" style="border-top: 1px dashed var(--wf-border-light);">
+                    <span>Grand Total</span>
+                    <span class="val" id="checkout-total">₹588</span>
+                  </div>
+                </div>
+
+                <div style="margin-top: auto;">
+                  <button class="btn-lowfi btn-place-order" id="btn-place-order-text">Place Order (₹588)</button>
+                </div>
+
+              </div>
+              <div class="wf-home-indicator">
+                <div class="home-bar-mock"></div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Screen 8: Order Confirmation -->
+          <div class="grid-item">
+            <div class="grid-item-header">8. ORDER CONFIRMATION</div>
+            <div class="wireframe-screen" id="grid-screen-confirmation" data-screen-id="confirmation">
+              <div class="wf-status-bar">
+                <span class="status-time">09:41</span>
+                <div class="status-right">
+                  <span>📶</span><span>🔋</span>
+                </div>
+              </div>
+              <div class="wf-body" style="justify-content: center; padding: 24px; text-align: center;">
+
+                <div class="success-checkmark-container">
+                  <div class="success-circle">✓</div>
+                </div>
+
+                <div class="conf-text-container">
+                  <h2 class="conf-title">Order Placed!</h2>
+                  <div class="conf-subtitle">Order #QB1024</div>
+                  <p class="conf-msg">
+                    Your payment was successful and the kitchen has received your food delivery request.
+                  </p>
+                  <p class="conf-time" style="margin-top: 16px; font-size: 15px;">
+                    Estimated Delivery: <b>35 mins</b>
+                  </p>
+                </div>
+
+                <div style="display: flex; flex-direction: column; gap: 12px; width: 100%;">
+                  <button class="btn-lowfi btn-track-order">Track Delivery Order</button>
+                  <button class="btn-lowfi-outline btn-back-home">Back to Homepage</button>
+                </div>
+
+              </div>
+              <div class="wf-home-indicator">
+                <div class="home-bar-mock"></div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Screen 9: Order Tracking -->
+          <div class="grid-item">
+            <div class="grid-item-header">9. ORDER TRACKING</div>
+            <div class="wireframe-screen" id="grid-screen-tracking" data-screen-id="tracking">
+              <div class="wf-status-bar">
+                <span class="status-time">09:41</span>
+                <div class="status-right">
+                  <span>📶</span><span>🔋</span>
+                </div>
+              </div>
+              <div class="wf-header-bar">
+                <div class="header-left">
+                  <a href="#" class="btn-icon-placeholder btn-back-confirmation">◀</a>
+                </div>
+                <div class="header-center">
+                  <span class="header-title">Track Delivery</span>
+                </div>
+                <div class="header-right"></div>
+              </div>
+              <div class="wf-body" style="padding: 16px 12px;">
+
+                <!-- Map Placeholder -->
+                <div class="tracking-map-container">
+                  <div class="map-grid-overlay"></div>
+                  <!-- Diagonal route mapping representing a grid street -->
+                  <div class="map-route-line"></div>
+                  <!-- Marker placeholders -->
+                  <div class="map-marker restaurant" title="Kitchen">🍳</div>
+                  <div class="map-marker rider" title="Courier">🏍️</div>
+                  <div class="map-marker home" title="Customer">🏠</div>
+                  <div
+                    style="position: absolute; bottom: 8px; right: 8px; background: #fff; border: 1px solid #000; font-size: 9px; padding: 2px 6px; font-weight: bold; font-family: var(--wf-font-mono);">
+                    MAP PLACEHOLDER
+                  </div>
+                </div>
+
+                <!-- Delivery ETA details -->
+                <div class="tracking-info">
+                  <div class="tracking-eta-row">
+                    <span class="tracking-eta-title">Arriving in</span>
+                    <span class="tracking-eta-time">12 mins</span>
+                  </div>
+                  <div
+                    style="display: flex; justify-content: space-between; font-size: 11px; color: var(--wf-text-secondary);">
+                    <span>Courier: Rajesh K.</span>
+                    <span class="tracking-order-num">#QB1024</span>
+                  </div>
+                </div>
+
+                <!-- Delivery milestones timeline -->
+                <div class="tracking-timeline">
+                  <div class="timeline-step completed">
+                    <div class="timeline-bullet">✓</div>
+                    <span>Order Confirmed (09:42 AM)</span>
+                  </div>
+                  <div class="timeline-step completed">
+                    <div class="timeline-bullet">✓</div>
+                    <span>Preparing Food in Kitchen</span>
+                  </div>
+                  <div class="timeline-step active">
+                    <div class="timeline-bullet">●</div>
+                    <span>Out for Delivery (In Transit)</span>
+                  </div>
+                  <div class="timeline-step pending">
+                    <div class="timeline-bullet">○</div>
+                    <span>Delivered & Handed Over</span>
+                  </div>
+                </div>
+
+                <div style="margin-top: auto; padding-top: 16px;">
+                  <button class="btn-lowfi-outline btn-back-home">Back to Homepage</button>
+                </div>
+
+              </div>
+              <div class="wf-home-indicator">
+                <div class="home-bar-mock"></div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Screen 10: Profile -->
+          <div class="grid-item">
+            <div class="grid-item-header">10. PROFILE SCREEN</div>
+            <div class="wireframe-screen" id="grid-screen-profile" data-screen-id="profile">
+              <div class="wf-status-bar">
+                <span class="status-time">09:41</span>
+                <div class="status-right">
+                  <span>📶</span><span>🔋</span>
+                </div>
+              </div>
+              <div class="wf-header-bar">
+                <div class="header-left"></div>
+                <div class="header-center">
+                  <span class="header-title">My Profile</span>
+                </div>
+                <div class="header-right"></div>
+              </div>
+              <div class="wf-body" style="padding: 16px 12px;">
+
+                <!-- Profile Avatar header card -->
+                <div
+                  style="text-align: center; margin-bottom: 24px; padding-bottom: 16px; border-bottom: 1px dashed var(--wf-border-light);">
+                  <div class="avatar-placeholder">JD</div>
+                  <h3 style="font-size: 16px; font-weight: bold; margin-bottom: 4px;">John Doe</h3>
+                  <p style="font-size: 12px; color: var(--wf-text-secondary); font-family: var(--wf-font-mono);">
+                    johndoe@email.com</p>
+                </div>
+
+                <!-- Account options list -->
+                <div class="profile-menu">
+                  <div class="profile-menu-item btn-track-order">
+                    <span>📦 My Active Orders</span>
+                    <span>▶</span>
+                  </div>
+                  <div class="profile-menu-item btn-go-location">
+                    <span>📍 Saved Delivery Addresses</span>
+                    <span>▶</span>
+                  </div>
+                  <div class="profile-menu-item profile-action-alert" data-action="Payment Methods">
+                    <span>💳 Payment Methods Settings</span>
+                    <span>▶</span>
+                  </div>
+                  <div class="profile-menu-item btn-go-restaurant">
+                    <span>❤️ Favorite Restaurants</span>
+                    <span>▶</span>
+                  </div>
+                  <div class="profile-menu-item profile-action-alert" data-action="Help & Support">
+                    <span>❓ Help & Support Center</span>
+                    <span>▶</span>
+                  </div>
+                  <div class="profile-menu-item profile-action-alert" data-action="Settings">
+                    <span>⚙️ App Settings</span>
+                    <span>▶</span>
+                  </div>
+                  <div class="profile-menu-item logout btn-back-welcome">
+                    <span>Logout Account</span>
+                  </div>
+                </div>
+
+              </div>
+
+              <!-- Bottom Nav Bar -->
+              <div class="wf-bottom-nav">
+                <a class="nav-tab btn-go-home">
+                  <div class="nav-icon-placeholder">🏠</div>
+                  <span>Home</span>
+                </a>
+                <a class="nav-tab btn-go-search">
+                  <div class="nav-icon-placeholder">🔍</div>
+                  <span>Search</span>
+                </a>
+                <a class="nav-tab btn-go-cart">
+                  <div class="nav-icon-placeholder">🛒</div>
+                  <span>Cart</span>
+                </a>
+                <a class="nav-tab active btn-go-profile">
+                  <div class="nav-icon-placeholder">👤</div>
+                  <span>Profile</span>
+                </a>
+              </div>
+              <div class="wf-home-indicator">
+                <div class="home-bar-mock"></div>
+              </div>
+            </div>
+          </div>
+
+        </div>
+      </div>
+
+      <!-- ========================================================
+           VIEW PANEL 2: INTERACTIVE SIMULATOR (Tapped Screen flow)
+           ======================================================== -->
+      <div class="view-panel" id="interactive-view">
+        <div class="interactive-layout">
+
+          <div class="phone-mockup">
+            <!-- Notch speaker and lens -->
+            <div class="phone-notch">
+              <div class="phone-speaker"></div>
+              <div class="phone-camera"></div>
+            </div>
+
+            <!-- Interactive screen injection viewport -->
+            <div class="phone-screen-container" id="interactive-screen-container">
+              <!-- JS will inject cloned active wireframe screens here -->
+            </div>
+          </div>
+
+          <!-- Instructions on how to interact -->
+          <div class="simulator-guide">
+            <h3>Interactive Prototype</h3>
+            <p>Click through the screens inside the device simulator. Use standard actions on the screen nodes to
+              transition:</p>
+            <div class="guide-step"><span class="step-num">1</span><span>Click <b>"Get Started"</b> on the splash
+                screen.</span></div>
+            <div class="guide-step"><span class="step-num">2</span><span>Select <b>"Continue to Home"</b> on the
+                location screen.</span></div>
+            <div class="guide-step"><span class="step-num">3</span><span>Explore categories or click <b>"Pizza
+                  Palace"</b> to view popular items.</span></div>
+            <div class="guide-step"><span class="step-num">4</span><span>Add pizza, click <b>"View Cart"</b>, adjust
+                amounts, then checkout.</span></div>
+            <div class="guide-step"><span class="step-num">5</span><span>Submit payment to confirm order and trigger
+                real-time route tracking.</span></div>
+            <p style="margin-top: 16px; padding-top: 12px; border-top: 1px dashed var(--dash-border); font-size: 12px;">
+              <b>Tip:</b> If you get lost, use the <b>Quick Screen Jump</b> dropdown in the sidebar to jump directly to
+              any design view!
+            </p>
+          </div>
+
+        </div>
+      </div>
+
+      <!-- ========================================================
+           VIEW PANEL 3: USER NAVIGATION FLOW CHART
+           ======================================================== -->
+      <div class="view-panel" id="flow-view">
+        <div class="flow-layout">
+          <div class="flow-title-section">
+            <h2>User Navigation Flow</h2>
+            <p>A mapping of screens representing the conversion funnels and branching structures built into the
+              prototype.</p>
+          </div>
+
+          <div class="flow-diagram-vertical">
+
+            <div class="flow-step-box" data-screen="welcome">
+              <h4>Screen 01</h4>
+              <p>Welcome Splash</p>
+            </div>
+
+            <div class="flow-step-arrow">↓</div>
+
+            <div class="flow-step-box" data-screen="location">
+              <h4>Screen 02</h4>
+              <p>Location Setup</p>
+            </div>
+
+            <div class="flow-step-arrow">↓</div>
+
+            <div class="flow-step-box" data-screen="home">
+              <h4>Screen 03</h4>
+              <p>Home Dashboard</p>
+            </div>
+
+            <div class="flow-split-container">
+              <!-- Branch to Search & Details -->
+              <div class="flow-branch">
+                <div class="flow-branch-label">Search Branch</div>
+                <div class="flow-step-arrow">↓</div>
+                <div class="flow-step-box" data-screen="search" style="width:200px;">
+                  <h4>Screen 04</h4>
+                  <p>Search & Tags</p>
+                </div>
+                <div class="flow-step-arrow">↓</div>
+                <div class="flow-step-box" data-screen="restaurant" style="width:200px;">
+                  <h4>Screen 05</h4>
+                  <p>Restaurant Details</p>
+                </div>
+              </div>
+
+              <!-- Direct Restaurant Selection -->
+              <div class="flow-branch">
+                <div class="flow-branch-label">Direct Selection</div>
+                <div class="flow-step-arrow">↓</div>
+                <div class="flow-step-box" data-screen="restaurant" style="width:200px;">
+                  <h4>Screen 05</h4>
+                  <p>Restaurant Details</p>
+                </div>
+              </div>
+
+              <!-- Profile Navigation -->
+              <div class="flow-branch">
+                <div class="flow-branch-label">Secondary Route</div>
+                <div class="flow-step-arrow">↓</div>
+                <div class="flow-step-box" data-screen="profile" style="width:200px;">
+                  <h4>Screen 10</h4>
+                  <p>User Profile</p>
+                </div>
+              </div>
+            </div>
+
+            <div class="flow-step-arrow">↓</div>
+
+            <div class="flow-step-box" data-screen="cart">
+              <h4>Screen 06</h4>
+              <p>Cart Review</p>
+            </div>
+
+            <div class="flow-step-arrow">↓</div>
+
+            <div class="flow-step-box" data-screen="checkout">
+              <h4>Screen 07</h4>
+              <p>Checkout & Payment</p>
+            </div>
+
+            <div class="flow-step-arrow">↓</div>
+
+            <div class="flow-step-box" data-screen="confirmation">
+              <h4>Screen 08</h4>
+              <p>Order Confirmation</p>
+            </div>
+
+            <div class="flow-step-arrow">↓</div>
+
+            <div class="flow-step-box" data-screen="tracking">
+              <h4>Screen 09</h4>
+              <p>Order Tracking</p>
+            </div>
+
+          </div>
+        </div>
+      </div>
+
+      <!-- ========================================================
+           VIEW PANEL 4: UX ANNOTATIONS (Description of UX Purposes)
+           ======================================================== -->
+      <div class="view-panel" id="annotations-view">
+        <div class="annotations-layout">
+          <div class="flow-title-section">
+            <h2>UX Annotations</h2>
+            <p>Technical and cognitive breakdown of design choices made for each low-fidelity mobile viewport.</p>
+          </div>
+
+          <div class="annotations-grid">
+
+            <div class="annotation-card" data-screen="welcome">
+              <div class="annotation-num">01</div>
+              <div class="annotation-body">
+                <h3>Welcome Screen</h3>
+                <p>Establishing brand presence and driving onboarding engagement instantly upon opening the application.
+                </p>
+                <ul class="annotation-ux-bullets">
+                  <li><b>Logo & Brand name:</b> Simple, prominent placement establishes visual hierarchy.</li>
+                  <li><b>Splash illustration:</b> Dotted rectangle placeholder represents dynamic marketing graphics.
+                  </li>
+                  <li><b>Clear call-to-action (CTA):</b> High-contrast "Get Started" button funnels users into
+                    onboarding conversion.</li>
+                  <li><b>Access controls:</b> Sub-link provides access to returning members without forcing registration
+                    cycles.</li>
+                </ul>
+              </div>
+            </div>
+
+            <div class="annotation-card" data-screen="location">
+              <div class="annotation-num">02</div>
+              <div class="annotation-body">
+                <h3>Location Setup</h3>
+                <p>Acquiring delivery coordinate metadata early to customize inventory calculations, restaurant
+                  availability, and delivery ETAs.</p>
+                <ul class="annotation-ux-bullets">
+                  <li><b>Progressive discovery:</b> Minimalist visual assets prompt user to submit address coordinate
+                    details.</li>
+                  <li><b>Geospatial auto-fill:</b> Highlighting "Use Current Location" to optimize input speed and
+                    accuracy.</li>
+                  <li><b>Manual text field:</b> Back-up input form with placeholder indicator for manual queries.</li>
+                  <li><b>Friction mitigation:</b> Sticky primary button confirms entry step to proceed.</li>
+                </ul>
+              </div>
+            </div>
+
+            <div class="annotation-card" data-screen="home">
+              <div class="annotation-num">03</div>
+              <div class="annotation-body">
+                <h3>Home Dashboard</h3>
+                <p>The operational hub of the app, designed for high-density discovery, filtering, and seamless pathways
+                  to products.</p>
+                <ul class="annotation-ux-bullets">
+                  <li><b>Header control block:</b> Quick settings navigation drawer toggle and customer profile status
+                    badge.</li>
+                  <li><b>Address anchor:</b> Persistent feedback of the selected address, allowing instant delivery
+                    adjustments.</li>
+                  <li><b>Global search field:</b> Prominent input box acting as a transition trigger to index-wide
+                    searching.</li>
+                  <li><b>Horizontal scroll categorizers:</b> Easy finger-reach circular categorizers with quick category
+                    icons.</li>
+                  <li><b>High-quality restaurant cards:</b> Displaying rating meta-tags and estimated travel times to
+                    inform decisions.</li>
+                </ul>
+              </div>
+            </div>
+
+            <div class="annotation-card" data-screen="search">
+              <div class="annotation-num">04</div>
+              <div class="annotation-body">
+                <h3>Search Directory</h3>
+                <p>Designed for query formulation, aiding recognition rather than recall with search tags and suggestion
+                  logs.</p>
+                <ul class="annotation-ux-bullets">
+                  <li><b>Active text input:</b> Autofocused styling with magnifying symbol and text delete buttons.</li>
+                  <li><b>Historical data tracking:</b> Suggestion logs representing recent searches to quicken recurring
+                    orders.</li>
+                  <li><b>Curated search tags:</b> Dotted outlines representing trending categories or items to inspire
+                    exploration.</li>
+                  <li><b>System integration:</b> Fully synchronized bottom tab menu for fast context switching.</li>
+                </ul>
+              </div>
+            </div>
+
+            <div class="annotation-card" data-screen="restaurant">
+              <div class="annotation-num">05</div>
+              <div class="annotation-body">
+                <h3>Restaurant Details</h3>
+                <p>Aggregates menu items and kitchen ratings into a structured list designed for rapid product
+                  comparisons.</p>
+                <ul class="annotation-ux-bullets">
+                  <li><b>Banner backdrop:</b> Tall rectangular wireframe block for restaurant atmosphere visualization.
+                  </li>
+                  <li><b>Essential metrics info:</b> Quick delivery estimates, cost brackets, rating levels, and cuisine
+                    labels.</li>
+                  <li><b>Menu hierarchy:</b> Structured food item tiles containing titles, subtitles, prices, and small
+                    food image mocks.</li>
+                  <li><b>Add triggers:</b> Inline buttons to adjust cart quantities immediately without leaving the main
+                    page.</li>
+                  <li><b>Overlay status bar:</b> Sticky horizontal popup bar showing current item counts and subtotals.
+                  </li>
+                </ul>
+              </div>
+            </div>
+
+            <div class="annotation-card" data-screen="cart">
+              <div class="annotation-num">06</div>
+              <div class="annotation-body">
+                <h3>Cart Review</h3>
+                <p>A checkout staging interface focusing on review confirmation, order modifications, and transactional
+                  clarity.</p>
+                <ul class="annotation-ux-bullets">
+                  <li><b>Restaurant attribution:</b> Highlights the originating source to maintain clarity in delivery
+                    conditions.</li>
+                  <li><b>Inline quantity steppers:</b> Plus-minus triggers to modify item counts on the fly.</li>
+                  <li><b>Explicit cost analysis:</b> Clear breakdown showing subtotal cost, delivery fees, and total
+                    amounts.</li>
+                  <li><b>Conversion CTA:</b> Large primary button to initiate the checkout payment process.</li>
+                </ul>
+              </div>
+            </div>
+
+            <div class="annotation-card" data-screen="checkout">
+              <div class="annotation-num">07</div>
+              <div class="annotation-body">
+                <h3>Checkout & Payment</h3>
+                <p>Minimizing drop-offs by organizing details sequentially: delivery location, payment selection, and
+                  final validation.</p>
+                <ul class="annotation-ux-bullets">
+                  <li><b>Delivery address block:</b> High-contrast review window with a quick shortcut to change
+                    locations.</li>
+                  <li><b>Payment methods selector:</b> Selectable radio rows representing UPI, credit cards, or cash
+                    options.</li>
+                  <li><b>Order summary overview:</b> Final transaction totals including delivery taxes and fees.</li>
+                  <li><b>Payment action button:</b> Place Order CTA containing the grand total to establish
+                    transparency.</li>
+                </ul>
+              </div>
+            </div>
+
+            <div class="annotation-card" data-screen="confirmation">
+              <div class="annotation-num">08</div>
+              <div class="annotation-body">
+                <h3>Order Confirmation</h3>
+                <p>A post-purchase confirmation screen to relieve anxiety and provide clear next steps.</p>
+                <ul class="annotation-ux-bullets">
+                  <li><b>Success confirmation:</b> Centered checkmark circle confirming the payment went through.</li>
+                  <li><b>Fulfillment tracking number:</b> Explicit order number for database search reference.</li>
+                  <li><b>Expectation setting:</b> Big delivery countdown timing indicator.</li>
+                  <li><b>Secondary actions:</b> Split buttons to proceed to live tracking or return to home.</li>
+                </ul>
+              </div>
+            </div>
+
+            <div class="annotation-card" data-screen="tracking">
+              <div class="annotation-num">09</div>
+              <div class="annotation-body">
+                <h3>Order Tracking</h3>
+                <p>Real-time delivery progress updates using maps and timelines to keep the user informed.</p>
+                <ul class="annotation-ux-bullets">
+                  <li><b>Cartographic illustration:</b> Grid map wireframe with lines showing route coordinates.</li>
+                  <li><b>Marker indicators:</b> Visual icons representing restaurant origin, rider location, and home
+                    endpoint.</li>
+                  <li><b>Arriving header:</b> Bold ETA indicator reading "Arriving in 12 mins".</li>
+                  <li><b>Milestone timeline:</b> Vertical bulleted lists indicating confirmed, preparing, transit, and
+                    delivery states.</li>
+                </ul>
+              </div>
+            </div>
+
+            <div class="annotation-card" data-screen="profile">
+              <div class="annotation-num">10</div>
+              <div class="annotation-body">
+                <h3>User Profile</h3>
+                <p>The centralized control center for user accounts, orders, saved preferences, and settings.</p>
+                <ul class="annotation-ux-bullets">
+                  <li><b>Personal card section:</b> Prominent circular avatar with details on name and account email.
+                  </li>
+                  <li><b>Action list:</b> Navigational tiles for saved cards, favorites, addresses, and tracking.</li>
+                  <li><b>Help & support triggers:</b> Access paths for troubleshooting active deliveries.</li>
+                  <li><b>Logout:</b> Bordered outline logout trigger to return to the onboarding splash screen.</li>
+                </ul>
+              </div>
+            </div>
+
+          </div>
+        </div>
+      </div>
+
+      <!-- ========================================================
+           VIEW PANEL 5: WIREFRAME PRESENTATION EXPORT VIEW (5x2 Grid)
+           ======================================================== -->
+      <div class="view-panel" id="presentation-view">
+        <div class="presentation-container">
+          <div class="presentation-header-block">
+            <h1>QuickBite — Food Delivery Mobile App</h1>
+            <h2>CodeAlpha UI/UX Design Internship — Task 1</h2>
+            <div class="presentation-badge">Low-Fidelity Wireframing</div>
+          </div>
+
+          <div class="presentation-grid" id="presentation-screens-grid">
+            <!-- JavaScript will clone and populate all 10 screens here dynamically -->
+          </div>
+
+          <div class="presentation-user-flow">
+            <h3 class="presentation-flow-title">User Navigation Flow</h3>
+            <div class="presentation-flow-chart">
+              <div class="pres-flow-box">
+                <span class="step-num">01</span>
+                <span class="step-name">Welcome</span>
+              </div>
+              <div class="pres-flow-arrow">➔</div>
+              <div class="pres-flow-box">
+                <span class="step-num">02</span>
+                <span class="step-name">Location</span>
+              </div>
+              <div class="pres-flow-arrow">➔</div>
+              <div class="pres-flow-box">
+                <span class="step-num">03</span>
+                <span class="step-name">Home</span>
+                <span class="pres-flow-sub-label">Profile is accessible via Bottom Nav</span>
+              </div>
+              <div class="pres-flow-arrow">➔</div>
+              <div class="pres-flow-box">
+                <span class="step-num">04</span>
+                <span class="step-name">Search</span>
+              </div>
+              <div class="pres-flow-arrow">➔</div>
+              <div class="pres-flow-box">
+                <span class="step-num">05</span>
+                <span class="step-name">Restaurant Details</span>
+              </div>
+              <div class="pres-flow-arrow">➔</div>
+              <div class="pres-flow-box">
+                <span class="step-num">*</span>
+                <span class="step-name">Food Selection</span>
+              </div>
+              <div class="pres-flow-arrow">➔</div>
+              <div class="pres-flow-box">
+                <span class="step-num">06</span>
+                <span class="step-name">Cart</span>
+              </div>
+              <div class="pres-flow-arrow">➔</div>
+              <div class="pres-flow-box">
+                <span class="step-num">07</span>
+                <span class="step-name">Checkout</span>
+              </div>
+              <div class="pres-flow-arrow">➔</div>
+              <div class="pres-flow-box">
+                <span class="step-num">08</span>
+                <span class="step-name">Order Confirmation</span>
+              </div>
+              <div class="pres-flow-arrow">➔</div>
+              <div class="pres-flow-box">
+                <span class="step-num">09</span>
+                <span class="step-name">Order Tracking</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- ========================================================
+           VIEW PANEL 6: DESIGN SYSTEM & SPECIFICATIONS
+           ======================================================== -->
+      <div class="view-panel" id="design-system-view">
+        <div class="ds-container">
+          <div class="ds-header-block">
+            <h1>QuickBite Design System</h1>
+            <p class="ds-subtitle">High-Fidelity Visual Language & Specifications</p>
+            <div class="ds-badge">Version 1.0 (Task 2)</div>
+          </div>
+
+          <div class="ds-intro">
+            <p>
+              This system defines the visual guidelines and token values used to elevate the QuickBite low-fidelity
+              wireframes into a premium, clean, mobile-first food delivery application. The design balances warm
+              culinary branding with functional, accessible layouts suitable for a professional product portfolio.
+            </p>
+          </div>
+
+          <!-- Section 1: Color Palette -->
+          <section class="ds-section">
+            <h2 class="ds-section-title">01. Color Palette</h2>
+            <p class="ds-section-desc">A warm food-related primary palette combined with clean warm neutrals and
+              accessible text contrast.</p>
+            <div class="ds-colors-grid">
+              <div class="ds-color-card">
+                <div class="ds-color-swatch" style="background-color: #E75A33;"></div>
+                <div class="ds-color-info">
+                  <h4>Primary Terracotta</h4>
+                  <code>#E75A33</code>
+                  <p>Culinary brand color. Used for primary CTAs, active highlights, and key icons.</p>
+                </div>
+              </div>
+              <div class="ds-color-card">
+                <div class="ds-color-swatch" style="background-color: #CD451E;"></div>
+                <div class="ds-color-info">
+                  <h4>Primary Hover/Active</h4>
+                  <code>#CD451E</code>
+                  <p>Darker terracotta shade for hover and pressed button states.</p>
+                </div>
+              </div>
+              <div class="ds-color-card">
+                <div class="ds-color-swatch" style="background-color: #FDF1EC;"></div>
+                <div class="ds-color-info">
+                  <h4>Primary Tint</h4>
+                  <code>#FDF1EC</code>
+                  <p>Soft coral tint used for icon backdrops and selected states.</p>
+                </div>
+              </div>
+              <div class="ds-color-card">
+                <div class="ds-color-swatch" style="background-color: #FAF9F5; border: 1px solid #EBE9E2;"></div>
+                <div class="ds-color-info">
+                  <h4>Canvas Background</h4>
+                  <code>#FAF9F5</code>
+                  <p>Off-white neutral backdrop representing a clean, warm canvas.</p>
+                </div>
+              </div>
+              <div class="ds-color-card">
+                <div class="ds-color-swatch" style="background-color: #FFFFFF; border: 1px solid #EBE9E2;"></div>
+                <div class="ds-color-info">
+                  <h4>Surface Card</h4>
+                  <code>#FFFFFF</code>
+                  <p>Solid white for menus, restaurant cards, and action containers.</p>
+                </div>
+              </div>
+              <div class="ds-color-card">
+                <div class="ds-color-swatch" style="background-color: #1C1B19;"></div>
+                <div class="ds-color-info">
+                  <h4>Charcoal Typography</h4>
+                  <code>#1C1B19</code>
+                  <p>Primary text color. High contrast and softer than pure black.</p>
+                </div>
+              </div>
+              <div class="ds-color-card">
+                <div class="ds-color-swatch" style="background-color: #5A5955;"></div>
+                <div class="ds-color-info">
+                  <h4>Slate Gray Body</h4>
+                  <code>#5A5955</code>
+                  <p>Secondary body text, descriptions, and helper annotations.</p>
+                </div>
+              </div>
+              <div class="ds-color-card">
+                <div class="ds-color-swatch" style="background-color: #EBE9E2;"></div>
+                <div class="ds-color-info">
+                  <h4>Soft Divider / Border</h4>
+                  <code>#EBE9E2</code>
+                  <p>Light neutral color for horizontal dividers, card borders, and grids.</p>
+                </div>
+              </div>
+            </div>
+          </section>
+
+          <!-- Section 2: Typography System -->
+          <section class="ds-section">
+            <h2 class="ds-section-title">02. Typography System</h2>
+            <p class="ds-section-desc">Modern sans-serif typefaces selected for legibility, scanning rhythm, and premium
+              character.</p>
+            <div class="ds-typo-container">
+              <div class="ds-typo-item">
+                <div class="ds-typo-label">Display Heading (Plus Jakarta Sans)</div>
+                <div class="ds-typo-preview heading-bold" style="font-size: 28px; font-weight: 800; line-height: 1.2;">
+                  QuickBite Food Delivery
+                </div>
+                <div class="ds-typo-spec">Plus Jakarta Sans Bold • 28px / 34px Line Height • tracking: -0.02em</div>
+              </div>
+              <div class="ds-typo-item">
+                <div class="ds-typo-label">Section Heading (Plus Jakarta Sans)</div>
+                <div class="ds-typo-preview heading-bold" style="font-size: 20px; font-weight: 700; line-height: 1.3;">
+                  Popular Restaurants Near You
+                </div>
+                <div class="ds-typo-spec">Plus Jakarta Sans Bold • 20px / 26px Line Height • tracking: -0.01em</div>
+              </div>
+              <div class="ds-typo-item">
+                <div class="ds-typo-label">Sub-header / Card Title (Inter)</div>
+                <div class="ds-typo-preview body-font" style="font-size: 15px; font-weight: 600; line-height: 1.4;">
+                  Pizza Margherita (Classic Fresh Cheese)
+                </div>
+                <div class="ds-typo-spec">Inter Semi-Bold • 15px / 21px Line Height</div>
+              </div>
+              <div class="ds-typo-item">
+                <div class="ds-typo-label">Primary Body / Controls (Inter)</div>
+                <div class="ds-typo-preview body-font" style="font-size: 14px; font-weight: 400; line-height: 1.5;">
+                  We need your delivery address to show available kitchens and courier routes.
+                </div>
+                <div class="ds-typo-spec">Inter Regular • 14px / 20px Line Height</div>
+              </div>
+              <div class="ds-typo-item">
+                <div class="ds-typo-label">Captions & Metadata (Inter)</div>
+                <div class="ds-typo-preview body-font" style="font-size: 11px; font-weight: 500; color: #5A5955;">
+                  ★ 4.5 ratings • 25 mins • Italian Cuisines
+                </div>
+                <div class="ds-typo-spec">Inter Medium • 11px / 15px Line Height</div>
+              </div>
+            </div>
+          </section>
+
+          <!-- Section 3: Component Comparison -->
+          <section class="ds-section">
+            <h2 class="ds-section-title">03. UI Components & Fidelity Comparison</h2>
+            <p class="ds-section-desc">Side-by-side comparison of wireframe elements against their high-fidelity design
+              counterparts.</p>
+
+            <div class="ds-comparison-grid">
+
+              <!-- 3. Button Styles -->
+              <div class="ds-comp-card">
+                <h3>3. Button Styles</h3>
+                <div class="ds-comp-view">
+                  <div class="ds-comp-col">
+                    <span class="ds-col-tag">Low-Fi Wireframe</span>
+                    <button class="btn-lowfi ds-demo-btn" style="margin-bottom: 8px;">Get Started</button>
+                    <button class="btn-lowfi-outline ds-demo-btn" style="margin-bottom: 8px;">Use Current
+                      Location</button>
+                    <button class="btn-lowfi-inline">Add +</button>
+                  </div>
+                  <div class="ds-comp-col hifi-demo-context">
+                    <span class="ds-col-tag hifi">High-Fidelity UI</span>
+                    <button class="btn-lowfi ds-demo-btn" style="margin-bottom: 8px;">Get Started</button>
+                    <button class="btn-lowfi-outline ds-demo-btn" style="margin-bottom: 8px;">Use Current
+                      Location</button>
+                    <button class="btn-lowfi-inline">Add +</button>
+                  </div>
+                </div>
+              </div>
+
+              <!-- 4. Input Styles -->
+              <div class="ds-comp-card">
+                <h3>4. Input Styles</h3>
+                <div class="ds-comp-view">
+                  <div class="ds-comp-col">
+                    <span class="ds-col-tag">Low-Fi Wireframe</span>
+                    <div class="input-lowfi-container" style="width: 100%;">
+                      <span class="input-lowfi-icon">🔍</span>
+                      <input type="text" class="input-lowfi" placeholder="Search..." value="Pizza">
+                    </div>
+                    <div style="display: flex; gap: 8px; width: 100%;">
+                      <label class="payment-option"
+                        style="width: 100%; border: 1px solid #000; padding: 6px; border-radius: 4px; display: flex; align-items: center; gap: 8px;">
+                        <input type="radio" checked> UPI Method
+                      </label>
+                    </div>
+                  </div>
+                  <div class="ds-comp-col hifi-demo-context">
+                    <span class="ds-col-tag hifi">High-Fidelity UI</span>
+                    <div class="input-lowfi-container" style="width: 100%;">
+                      <span class="input-lowfi-icon">🔍</span>
+                      <input type="text" class="input-lowfi" placeholder="Search..." value="Pizza">
+                    </div>
+                    <div style="display: flex; gap: 8px; width: 100%;">
+                      <label class="payment-option selected"
+                        style="width: 100%; display: flex; align-items: center; gap: 8px;">
+                        <input type="radio" checked> UPI Method
+                      </label>
+                    </div>
+                  </div>
+                </div>
+              </div>
+
+              <!-- 5. Card Styles -->
+              <div class="ds-comp-card">
+                <h3>5. Card Styles</h3>
+                <div class="ds-comp-view">
+                  <div class="ds-comp-col">
+                    <span class="ds-col-tag">Low-Fi Wireframe</span>
+                    <div class="restaurant-card" style="width: 100%; pointer-events: none;">
+                      <div class="img-placeholder" style="height: 60px;">
+                        <svg viewBox="0 0 100 100" preserveAspectRatio="none">
+                          <line x1="0" y1="0" x2="100" y2="100" stroke="#ccc"></line>
+                          <line x1="100" y1="0" x2="0" y2="100" stroke="#ccc"></line>
+                        </svg>
+                        <span>Banner [1]</span>
+                      </div>
+                      <div class="restaurant-card-info">
+                        <div class="restaurant-name">Pizza Palace</div>
+                        <div class="restaurant-meta">★ 4.5 • 25-30 mins</div>
+                      </div>
+                    </div>
+                  </div>
+                  <div class="ds-comp-col hifi-demo-context">
+                    <span class="ds-col-tag hifi">High-Fidelity UI</span>
+                    <div class="restaurant-card" style="width: 100%; pointer-events: none;">
+                      <div class="img-placeholder" style="height: 60px;">
+                        <div class="hifi-vector-art">🍕</div>
+                        <span>Banner [1]</span>
+                      </div>
+                      <div class="restaurant-card-info">
+                        <div class="restaurant-name">Pizza Palace</div>
+                        <div class="restaurant-meta">★ 4.5 • 25-30 mins</div>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+
+              <!-- 6. Navigation Style -->
+              <div class="ds-comp-card">
+                <h3>6. Navigation Style</h3>
+                <div class="ds-comp-view">
+                  <div class="ds-comp-col">
+                    <span class="ds-col-tag">Low-Fi Wireframe</span>
+                    <div class="wf-bottom-nav" style="width: 100%; height: 50px;">
+                      <a class="nav-tab active" style="font-size: 8px; pointer-events: none;">
+                        <div class="nav-icon-placeholder" style="width: 16px; height: 16px; font-size: 8px;">🏠</div>
+                        <span>Home</span>
+                      </a>
+                      <a class="nav-tab" style="font-size: 8px; pointer-events: none;">
+                        <div class="nav-icon-placeholder" style="width: 16px; height: 16px; font-size: 8px;">🔍</div>
+                        <span>Search</span>
+                      </a>
+                    </div>
+                  </div>
+                  <div class="ds-comp-col hifi-demo-context">
+                    <span class="ds-col-tag hifi">High-Fidelity UI</span>
+                    <div class="wf-bottom-nav" style="width: 100%; height: 50px;">
+                      <a class="nav-tab active" style="font-size: 8px; pointer-events: none;">
+                        <div class="nav-icon-placeholder" style="width: 16px; height: 16px; font-size: 8px;">🏠</div>
+                        <span>Home</span>
+                      </a>
+                      <a class="nav-tab" style="font-size: 8px; pointer-events: none;">
+                        <div class="nav-icon-placeholder" style="width: 16px; height: 16px; font-size: 8px;">🔍</div>
+                        <span>Search</span>
+                      </a>
+                    </div>
+                  </div>
+                </div>
+              </div>
+
+              <!-- 7. Icon Style -->
+              <div class="ds-comp-card">
+                <h3>7. Icon Style</h3>
+                <div class="ds-comp-view">
+                  <div class="ds-comp-col">
+                    <span class="ds-col-tag">Low-Fi Wireframe</span>
+                    <div style="display: flex; gap: 12px; align-items: center; justify-content: center; height: 100%;">
+                      <div class="btn-icon-placeholder" style="pointer-events: none;">◀</div>
+                      <div class="btn-icon-placeholder circle" style="pointer-events: none;">♡</div>
+                    </div>
+                  </div>
+                  <div class="ds-comp-col hifi-demo-context">
+                    <span class="ds-col-tag hifi">High-Fidelity UI</span>
+                    <div style="display: flex; gap: 12px; align-items: center; justify-content: center; height: 100%;">
+                      <div class="btn-icon-placeholder" style="pointer-events: none;">◀</div>
+                      <div class="btn-icon-placeholder circle" style="pointer-events: none;">♡</div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+
+              <!-- 8. Spacing & 9. Border Radius -->
+              <div class="ds-comp-card">
+                <h3>8. Spacing & 9. Border Radius</h3>
+                <div class="ds-comp-view">
+                  <div class="ds-comp-col">
+                    <span class="ds-col-tag">Low-Fi Wireframe</span>
+                    <div
+                      style="border: 2px solid #000; border-radius: 4px; padding: 12px; background: #fff; width: 100%; text-align: center; font-size: 11px;">
+                      Border Radius: 4px<br>Padding: 12px
+                    </div>
+                  </div>
+                  <div class="ds-comp-col hifi-demo-context">
+                    <span class="ds-col-tag hifi">High-Fidelity UI</span>
+                    <div
+                      style="border: 1px solid var(--wf-border-light); border-radius: 12px; padding: 16px; background: #fff; width: 100%; text-align: center; font-size: 11px;">
+                      Border Radius: 12px<br>Padding: 16px (Consistent grid)
+                    </div>
+                  </div>
+                </div>
+              </div>
+
+              <!-- 10. Image Style -->
+              <div class="ds-comp-card">
+                <h3>10. Image Style</h3>
+                <div class="ds-comp-view">
+                  <div class="ds-comp-col">
+                    <span class="ds-col-tag">Low-Fi Wireframe</span>
+                    <div class="img-placeholder" style="height: 80px; width: 100%; pointer-events: none;">
+                      <svg viewBox="0 0 100 100" preserveAspectRatio="none">
+                        <line x1="0" y1="0" x2="100" y2="100" stroke="#ccc"></line>
+                        <line x1="100" y1="0" x2="0" y2="100" stroke="#ccc"></line>
+                      </svg>
+                      <span>Splash Banner</span>
+                    </div>
+                  </div>
+                  <div class="ds-comp-col hifi-demo-context">
+                    <span class="ds-col-tag hifi">High-Fidelity UI</span>
+                    <div class="img-placeholder" style="height: 80px; width: 100%; pointer-events: none;">
+                      <div class="hifi-vector-art">🍔</div>
+                      <span>Fresh Gourmet Burger</span>
+                    </div>
+                  </div>
+                </div>
+              </div>
+
+              <!-- 11. Status/Feedback Colors -->
+              <div class="ds-comp-card">
+                <h3>11. Status/Feedback Colors</h3>
+                <div class="ds-comp-view">
+                  <div class="ds-comp-col">
+                    <span class="ds-col-tag">Low-Fi Wireframe</span>
+                    <div style="display: flex; flex-direction: column; gap: 8px; width: 100%;">
+                      <div style="border: 1px solid #000; padding: 6px; text-align: center; font-size: 11px;">✓ Success
+                        State</div>
+                      <div style="border: 1px solid #000; padding: 6px; text-align: center; font-size: 11px;">● Active
+                        Stage</div>
+                    </div>
+                  </div>
+                  <div class="ds-comp-col hifi-demo-context">
+                    <span class="ds-col-tag hifi">High-Fidelity UI</span>
+                    <div style="display: flex; flex-direction: column; gap: 8px; width: 100%;">
+                      <div class="success-circle"
+                        style="width: auto; height: auto; padding: 6px; border-radius: 8px; font-size: 11px; display: block;">
+                        ✓ Order Confirmed</div>
+                      <div class="timeline-step active" style="font-size: 11px;">
+                        <div class="timeline-bullet" style="display: inline-flex; margin-right: 6px;">●</div>Transit
+                        Status
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+
+            </div>
+          </section>
+        </div>
+      </div>
+
+    </main>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+
+</html>
